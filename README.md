@@ -1,6 +1,6 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 29 Nov 2026, 08:10 AM IST (Auto-syncs every 45 min)
+> **Last Updated:** 29 Nov 2026, 04:33 PM IST (Auto-syncs every 45 min)
 
 ### 🌴 Rest / Holiday Day (Sunday)
 No mandatory problems scheduled for today.
@@ -13,5 +13,5 @@ No mandatory problems scheduled for today.
 | #1 | **Sanish Dalvi** | [SanishDalvi](https://leetcode.com/SanishDalvi) | 0 | 🌴 Sunday | 159 |
 | #2 | **Veerbhadra Mahant** | [Veerbhadra_Mahant](https://leetcode.com/Veerbhadra_Mahant) | 0 | 🌴 Sunday | 95 |
 | #3 | **Tanvi Jadhav** | [tanvi_jadhav7](https://leetcode.com/tanvi_jadhav7) | 0 | 🌴 Sunday | 31 |
-| #4 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 0 | 🌴 Sunday | 19 |
+| #4 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 1 | 🌴 Sunday | 20 |
 | #5 | **Badal Dadwani** | [Badal0711](https://leetcode.com/Badal0711) | 0 | 🌴 Sunday | 0 |
