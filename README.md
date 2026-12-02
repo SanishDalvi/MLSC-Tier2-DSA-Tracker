@@ -1,6 +1,6 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 02 Dec 2026, 06:39 PM IST (Auto-syncs every 45 min)
+> **Last Updated:** 02 Dec 2026, 09:45 PM IST (Auto-syncs every 45 min)
 
 ### 📅 Assigned Problems for Day 76 (02-12):
 - [Course Schedule](https://leetcode.com/problems/course-schedule/)
@@ -16,5 +16,5 @@
 | #1 | **Sanish Dalvi** | [SanishDalvi](https://leetcode.com/SanishDalvi) | 5 | ❌ 0/4 (Pending) | 164 |
 | #2 | **Veerbhadra Mahant** | [Veerbhadra_Mahant](https://leetcode.com/Veerbhadra_Mahant) | 0 | ❌ 0/4 (Pending) | 95 |
 | #3 | **Tanvi Jadhav** | [tanvi_jadhav7](https://leetcode.com/tanvi_jadhav7) | 0 | ❌ 0/4 (Pending) | 31 |
-| #4 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 0 | ❌ 0/4 (Pending) | 22 |
+| #4 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 1 | ❌ 0/4 (Pending) | 23 |
 | #5 | **Badal Dadwani** | [Badal0711](https://leetcode.com/Badal0711) | 0 | ❌ 0/4 (Pending) | 0 |
