@@ -1,20 +1,20 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 04 Dec 2026, 10:57 PM IST (Auto-syncs every 45 min)
+> **Last Updated:** 05 Dec 2026, 04:09 AM IST (Auto-syncs every 45 min)
 
-### 📅 Assigned Problems for Day 78 (04-12):
-- [Minimum Number of Refueling Stops](https://leetcode.com/problems/minimum-number-of-refueling-stops/)
-- [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/)
-- [Unique Paths](https://leetcode.com/problems/unique-paths/)
-- [N-Queens](https://leetcode.com/problems/n-queens/)
+### 📅 Assigned Problems for Day 79 (05-12):
+- [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/)
+- [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/)
+- [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)
+- [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/)
 
 ---
 
 ### 🏆 Team Leaderboard
 | Rank | Member | LeetCode Profile | Solved Today | Drive Status | Total All-Time Solved |
 | :---: | :--- | :--- | :---: | :--- | :---: |
-| #1 | **Sanish Dalvi** | [SanishDalvi](https://leetcode.com/SanishDalvi) | 5 | ❌ 0/4 (Pending) | 171 |
+| #1 | **Sanish Dalvi** | [SanishDalvi](https://leetcode.com/SanishDalvi) | 0 | ❌ 0/4 (Pending) | 171 |
 | #2 | **Veerbhadra Mahant** | [Veerbhadra_Mahant](https://leetcode.com/Veerbhadra_Mahant) | 0 | ❌ 0/4 (Pending) | 95 |
 | #3 | **Tanvi Jadhav** | [tanvi_jadhav7](https://leetcode.com/tanvi_jadhav7) | 0 | ❌ 0/4 (Pending) | 31 |
-| #4 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 1 | ❌ 0/4 (Pending) | 25 |
+| #4 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 0 | ❌ 0/4 (Pending) | 25 |
 | #5 | **Badal Dadwani** | [Badal0711](https://leetcode.com/Badal0711) | 0 | ❌ 0/4 (Pending) | 0 |
