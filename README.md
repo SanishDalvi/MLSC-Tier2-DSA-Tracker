@@ -1,6 +1,6 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 10 Dec 2026, 02:23 PM IST (Auto-syncs every 45 min)
+> **Last Updated:** 11 Dec 2026, 12:28 AM IST (Auto-syncs every 45 min)
 
 ### 📅 Assigned Problems for Day 83 (10-12):
 - [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/)
@@ -13,7 +13,7 @@
 ### 🏆 Team Leaderboard
 | Rank | Member | LeetCode Profile | Solved Today | Drive Status | Total All-Time Solved |
 | :---: | :--- | :--- | :---: | :--- | :---: |
-| #1 | **Sanish Dalvi** | [SanishDalvi](https://leetcode.com/SanishDalvi) | 0 | ❌ 0/4 (Pending) | 200 |
+| #1 | **Sanish Dalvi** | [SanishDalvi](https://leetcode.com/SanishDalvi) | 4 | ❌ 0/4 (Pending) | 204 |
 | #2 | **Veerbhadra Mahant** | [Veerbhadra_Mahant](https://leetcode.com/Veerbhadra_Mahant) | 0 | ❌ 0/4 (Pending) | 95 |
 | #3 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 2 | ❌ 0/4 (Pending) | 32 |
 | #4 | **Tanvi Jadhav** | [tanvi_jadhav7](https://leetcode.com/tanvi_jadhav7) | 0 | ❌ 0/4 (Pending) | 31 |
