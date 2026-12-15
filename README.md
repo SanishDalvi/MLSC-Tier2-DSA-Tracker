@@ -1,6 +1,6 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 15 Dec 2026, 05:36 PM IST (Auto-syncs every 45 min)
+> **Last Updated:** 15 Dec 2026, 08:29 PM IST (Auto-syncs every 45 min)
 
 ### 📅 Assigned Problems for Day 87 (15-12):
 - [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/)
