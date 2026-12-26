@@ -1,20 +1,17 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 27 Dec 2026, 01:32 AM IST (Auto-syncs every 45 min)
+> **Last Updated:** 27 Dec 2026, 05:02 AM IST (Auto-syncs every 45 min)
 
-### 📅 Assigned Problems for Day 96 (26-12):
-- [Target Sum](https://leetcode.com/problems/target-sum/)
-- [Coin Change II](https://leetcode.com/problems/coin-change-ii/)
-- [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/)
-- [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
+### 🌴 Rest / Holiday Day (Sunday)
+No mandatory problems scheduled for today.
 
 ---
 
 ### 🏆 Team Leaderboard
 | Rank | Member | LeetCode Profile | Solved Today | Drive Status | Total All-Time Solved |
 | :---: | :--- | :--- | :---: | :--- | :---: |
-| #1 | **Sanish Dalvi** | [SanishDalvi](https://leetcode.com/SanishDalvi) | 6 | ❌ 0/4 (Pending) | 216 |
-| #2 | **Veerbhadra Mahant** | [Veerbhadra_Mahant](https://leetcode.com/Veerbhadra_Mahant) | 0 | ❌ 0/4 (Pending) | 95 |
-| #3 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 1 | ❌ 0/4 (Pending) | 51 |
-| #4 | **Tanvi Jadhav** | [tanvi_jadhav7](https://leetcode.com/tanvi_jadhav7) | 0 | ❌ 0/4 (Pending) | 31 |
-| #5 | **Badal Dadwani** | [Badal0711](https://leetcode.com/Badal0711) | 0 | ❌ 0/4 (Pending) | 0 |
+| #1 | **Sanish Dalvi** | [SanishDalvi](https://leetcode.com/SanishDalvi) | 0 | 🌴 Sunday | 216 |
+| #2 | **Veerbhadra Mahant** | [Veerbhadra_Mahant](https://leetcode.com/Veerbhadra_Mahant) | 0 | 🌴 Sunday | 95 |
+| #3 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 0 | 🌴 Sunday | 51 |
+| #4 | **Tanvi Jadhav** | [tanvi_jadhav7](https://leetcode.com/tanvi_jadhav7) | 0 | 🌴 Sunday | 31 |
+| #5 | **Badal Dadwani** | [Badal0711](https://leetcode.com/Badal0711) | 0 | 🌴 Sunday | 0 |
