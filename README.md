@@ -1,12 +1,12 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 29 Dec 2026, 01:26 AM IST (Auto-syncs every 45 min)
+> **Last Updated:** 29 Dec 2026, 05:45 AM IST (Auto-syncs every 45 min)
 
-### 📅 Assigned Problems for Day 97 (28-12):
-- [Maximal Square](https://leetcode.com/problems/maximal-square/)
-- [Triangle](https://leetcode.com/problems/triangle/)
-- [Out of Boundary Paths](https://leetcode.com/problems/out-of-boundary-paths/)
-- [Course Schedule III](https://leetcode.com/problems/course-schedule-iii/)
+### 📅 Assigned Problems for Day 98 (29-12):
+- [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/)
+- [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/)
+- [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/)
+- [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/)
 
 ---
 
@@ -15,6 +15,6 @@
 | :---: | :--- | :--- | :---: | :--- | :---: |
 | #1 | **Sanish Dalvi** | [SanishDalvi](https://leetcode.com/SanishDalvi) | 0 | ❌ 0/4 (Pending) | 217 |
 | #2 | **Veerbhadra Mahant** | [Veerbhadra_Mahant](https://leetcode.com/Veerbhadra_Mahant) | 0 | ❌ 0/4 (Pending) | 95 |
-| #3 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 1 | ❌ 0/4 (Pending) | 53 |
+| #3 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 0 | ❌ 0/4 (Pending) | 53 |
 | #4 | **Tanvi Jadhav** | [tanvi_jadhav7](https://leetcode.com/tanvi_jadhav7) | 0 | ❌ 0/4 (Pending) | 31 |
 | #5 | **Badal Dadwani** | [Badal0711](https://leetcode.com/Badal0711) | 0 | ❌ 0/4 (Pending) | 0 |
