@@ -1,12 +1,12 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 30 Dec 2026, 07:30 PM IST (Auto-syncs every 45 min)
+> **Last Updated:** 31 Dec 2026, 02:08 AM IST (Auto-syncs every 45 min)
 
-### 📅 Assigned Problems for Day 99 (30-12):
-- [House Robber](https://leetcode.com/problems/house-robber/)
-- [House Robber II](https://leetcode.com/problems/house-robber-ii/)
-- [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)
-- [Burst Balloons](https://leetcode.com/problems/burst-balloons/)
+### 📅 Assigned Problems for Day 100 (31-12):
+- [Jump Game](https://leetcode.com/problems/jump-game/)
+- [Jump Game II](https://leetcode.com/problems/jump-game-ii/)
+- [Gas Station](https://leetcode.com/problems/gas-station/)
+- [Palindrome Partitioning II](https://leetcode.com/problems/palindrome-partitioning-ii/)
 
 ---
 
@@ -15,6 +15,6 @@
 | :---: | :--- | :--- | :---: | :--- | :---: |
 | #1 | **Sanish Dalvi** | [SanishDalvi](https://leetcode.com/SanishDalvi) | 0 | ❌ 0/4 (Pending) | 219 |
 | #2 | **Veerbhadra Mahant** | [Veerbhadra_Mahant](https://leetcode.com/Veerbhadra_Mahant) | 0 | ❌ 0/4 (Pending) | 95 |
-| #3 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 0 | ❌ 0/4 (Pending) | 54 |
+| #3 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 0 | ❌ 0/4 (Pending) | 55 |
 | #4 | **Tanvi Jadhav** | [tanvi_jadhav7](https://leetcode.com/tanvi_jadhav7) | 0 | ❌ 0/4 (Pending) | 31 |
 | #5 | **Badal Dadwani** | [Badal0711](https://leetcode.com/Badal0711) | 0 | ❌ 0/4 (Pending) | 0 |
