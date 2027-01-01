@@ -1,6 +1,6 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 01 Jan 2027, 05:23 PM IST (Auto-syncs every 45 min)
+> **Last Updated:** 02 Jan 2027, 01:13 AM IST (Auto-syncs every 45 min)
 
 ### 🌴 Rest / Holiday Day (Rest Day)
 No mandatory problems scheduled for today.
@@ -12,6 +12,6 @@ No mandatory problems scheduled for today.
 | :---: | :--- | :--- | :---: | :--- | :---: |
 | #1 | **Sanish Dalvi** | [SanishDalvi](https://leetcode.com/SanishDalvi) | 0 | 🌴 Rest Day | 219 |
 | #2 | **Veerbhadra Mahant** | [Veerbhadra_Mahant](https://leetcode.com/Veerbhadra_Mahant) | 0 | 🌴 Rest Day | 95 |
-| #3 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 0 | 🌴 Rest Day | 56 |
+| #3 | **Nirav Neve** | [NotNirav](https://leetcode.com/NotNirav) | 1 | 🌴 Rest Day | 57 |
 | #4 | **Tanvi Jadhav** | [tanvi_jadhav7](https://leetcode.com/tanvi_jadhav7) | 0 | 🌴 Rest Day | 31 |
 | #5 | **Badal Dadwani** | [Badal0711](https://leetcode.com/Badal0711) | 0 | 🌴 Rest Day | 0 |
